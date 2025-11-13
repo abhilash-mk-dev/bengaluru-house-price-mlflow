@@ -1,0 +1,10 @@
+artifact_location: file:///home/user/manipal/MLflow/notebooks/mlruns/263702637772137376/models/m-4e7da9f5e95a41a0add68ec5abf253ae/artifacts
+creation_timestamp: 1760292728839
+experiment_id: '263702637772137376'
+last_updated_timestamp: 1760292742629
+model_id: m-4e7da9f5e95a41a0add68ec5abf253ae
+model_type: null
+name: model
+source_run_id: 21a8f9457b3a402f824663c478aae015
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/user/manipal/MLflow/notebooks/mlruns/263702637772137376/d06aae4678954d06af7b42a11d84549a/artifacts
+end_time: 1760278792743
+entry_point_name: ''
+experiment_id: '263702637772137376'
+lifecycle_stage: active
+run_id: d06aae4678954d06af7b42a11d84549a
+run_name: ridge_regression_v1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760278781529
+status: 3
+tags: []
+user_id: user

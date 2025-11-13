@@ -1,0 +1,14 @@
+artifact_uri: file:///home/user/manipal/MLflow/notebooks/mlruns/0/4581d2ed18cc4eb38bb0ee4fe3c5cae6/artifacts
+end_time: 1760219134420
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4581d2ed18cc4eb38bb0ee4fe3c5cae6
+run_name: bengaluru_house_price_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760219122337
+status: 3
+tags: []
+user_id: user

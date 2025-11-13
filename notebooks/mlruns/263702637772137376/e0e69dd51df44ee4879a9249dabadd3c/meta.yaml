@@ -1,0 +1,14 @@
+artifact_uri: file:///home/user/manipal/MLflow/notebooks/mlruns/263702637772137376/e0e69dd51df44ee4879a9249dabadd3c/artifacts
+end_time: 1760292384613
+entry_point_name: ''
+experiment_id: '263702637772137376'
+lifecycle_stage: active
+run_id: e0e69dd51df44ee4879a9249dabadd3c
+run_name: ridge_alpha_50
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760292362325
+status: 3
+tags: []
+user_id: user

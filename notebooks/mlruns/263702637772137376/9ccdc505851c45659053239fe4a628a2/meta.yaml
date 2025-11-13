@@ -1,0 +1,14 @@
+artifact_uri: file:///home/user/manipal/MLflow/notebooks/mlruns/263702637772137376/9ccdc505851c45659053239fe4a628a2/artifacts
+end_time: 1760291981314
+entry_point_name: ''
+experiment_id: '263702637772137376'
+lifecycle_stage: active
+run_id: 9ccdc505851c45659053239fe4a628a2
+run_name: lasso_alpha_0.001
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760291965345
+status: 3
+tags: []
+user_id: user
